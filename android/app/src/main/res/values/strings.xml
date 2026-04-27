@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NeighborFit</string>
+    <string name="title_activity_main">NeighborFit</string>
+    <string name="package_name">com.neighborfit.app</string>
+    <string name="custom_url_scheme">com.neighborfit.app</string>
+</resources>
